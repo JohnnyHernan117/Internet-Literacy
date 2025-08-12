@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IA3 Team Johnny Hernandez</title>
+ <!-- Bootstrap Library Here -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-GLhlTQ8iRABdZLl6O3oVMWSktQOp6b7In1Zl3/Jr59b6EGGoI1aFkw7cmDA6j6gD" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js" integrity="sha384-w76AqPfDkMBDXo30jS1Sgez6pr3x5MlQ1ZAGC+nuZB+EYdgRZgiwxhTBTkF7CXvN" crossorigin="anonymous"></script>
+
+ <!-- CSS Here -->
+<style>
+    .container-team{
+        background-color: grey;
+        padding: 20px;
+    }
+
+    .member{
+        width: 300px;
+        height: 300px;
+        border-radius: 50%;
+        border: 5px solid lightgrey;
+    }
+
+    .box{
+        background-color: lightgray;
+        padding: 20px;
+        border: 5px solid black;
+        border-radius: 30px;
+    }
+
+.container-team h2{
+    color: yellow;
+    font-size: 40px;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 20px;
+}
+
+.container-team h3{
+    color: rgb(30, 20, 20);
+    font-size: 40px;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 20px;
+}
+
+.container-team p{
+    color: rgb(30, 20, 20);
+    font-size: 40px;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 20px;
+}
+
+.box:hover{
+    background-color: lightyellow;
+    box-shadow: 5px 5px 5px black;
+    transition: 1s;
+}
+</style>
+    <!-- JavaScript -->
+    <script>
+        //image1
+        function hoverImage1(){
+            document.getElementById("image1").src="images/image11.jpg"
+        }
+        function unhoverImage1(){
+            document.getElementById("image1").src="images/image1.jpg"
+        }
+        //image2
+        function hoverImage2(){
+            document.getElementById("image2").src="images/image22.jpg"
+        }
+        function unhoverImage2(){
+            document.getElementById("image2").src="images/image2.jpg"
+        }
+        //image3
+        function hoverImage3(){
+            document.getElementById("image3").src="images/image33.jpg"
+        }
+        function unhoverImage3(){
+            document.getElementById("image3").src="images/image3.jpg"
+        } 
+    </script>
+
+</head>
+<body>
+    <!-- HTML Content Here -->
+    <div class="container-team text-center">
+        <div class="row">
+                
+                <h2>CoolCore Technologies</h2>
+            
+                
+                <!-- column1 -->
+                <div class="col-sm-4">
+                    <div class="box">
+                        <h3> CEO</h3>
+                        <img class="member" id="image1" src="images/image1.jpg" onmouseover="hoverImage1()" onmouseout="unhoverImage1()">
+                        <p> Johnny Hernandez</p>
+                    </div>
+                </div>
+
+                <!-- column 2 -->
+                <div class="col-sm-4">
+                    <div class="box">
+                        <h3> CTO</h3>
+                        <img class="member" id="image2" src="images/image2.jpg" onmouseover="hoverImage2()" onmouseout="unhoverImage2()">
+                        <p> DoomSlayer</p>
+                    </div>
+                </div>
+
+                <!-- column 3 -->
+                <div class="col-sm-4">
+                    <div class="box">
+                        <h3> CMO</h3>
+                        <img class="member" id="image3" src="images/image3.jpg" onmouseover="hoverImage3()" onmouseout="unhoverImage3()">
+                        <p> Kiryu</p>
+                    </div>
+                </div>
+        </div>
+
+
+    </div>
+</body>
+</html>

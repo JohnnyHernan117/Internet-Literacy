@@ -1,0 +1,911 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CoolCore Technologies</title>
+ <!-- Bootstrap Library Here -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-GLhlTQ8iRABdZLl6O3oVMWSktQOp6b7In1Zl3/Jr59b6EGGoI1aFkw7cmDA6j6gD" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js" integrity="sha384-w76AqPfDkMBDXo30jS1Sgez6pr3x5MlQ1ZAGC+nuZB+EYdgRZgiwxhTBTkF7CXvN" crossorigin="anonymous"></script>
+
+ <!-- CSS Here -->
+  <style>
+    /* IA1 */
+    .container-company {
+        background-color: grey;
+        height:400px;
+
+    }
+    .container-company h2{
+        font-size: 60px;
+        color: orange;
+        font-family: Arial, Helvetica, sans-serif;
+        padding: 20px;
+        padding-top: 80px;
+        text-shadow: 5px 5px 5px black;
+        font-weight: bolder;
+    }
+    .container-company p{
+        font-size: 40px;
+        color: whitesmoke;
+        font-family: Arial, Helvetica, sans-serif;
+        padding: 10px;
+    }
+    .container-company button{
+        font-size: 30px;
+        color: lightyellow;
+        background-color: rgb(89, 89, 89);
+        font-family: Arial, Helvetica, sans-serif;
+        padding: 10px;
+
+        width: 350px;
+        border: 3px solid black;
+    }
+
+    /* responsive web design - smartphone  */
+
+    @media only screen and (max-width:600px){
+        .container-company h2{
+            font-size: 50px;
+
+        }
+        .container-company p{
+            font-size: 20px;
+
+        }
+    }
+
+    /* IA2 */
+    .Product{
+        width:225px;
+        height:225px;
+        border: 5px solid darkgray;
+        border-radius: 50%;
+        padding: 0px;
+        margin: 10px;
+    }
+    .container-product{
+        background-color: beige;
+        padding: 20px;
+    }
+    .container-product h2{
+        font-size: 40px;
+        color: brown;
+        font-weight: bolder;
+        font-family: 'Times New Roman', Times, serif;
+    }
+    .container-product p{
+         font-size: 20px;
+        color: grey;
+        font-weight: lighter;
+        font-family: 'Times New Roman', Times, serif;
+    }
+    .container-product button{
+        font-size: 25px;
+        color: white;
+        background-color: darkgrey;
+        width: 300px;
+    }
+
+    /* IA3 */
+    .container-team{
+        background-color: grey;
+        padding: 20px;
+    }
+
+    .member{
+        width: 300px;
+        height: 300px;
+        border-radius: 50%;
+        border: 5px solid lightgrey;
+    }
+
+    .box{
+        background-color: lightgray;
+        padding: 20px;
+        border: 5px solid black;
+        border-radius: 30px;
+    }
+
+    .container-team h2{
+        color: yellow;
+        font-size: 40px;
+        font-weight: bold;
+        font-family: Arial, Helvetica, sans-serif;
+        margin: 20px;
+    }
+
+    .container-team h3{
+        color: rgb(30, 20, 20);
+        font-size: 40px;
+        font-weight: bold;
+        font-family: Arial, Helvetica, sans-serif;
+        margin: 20px;
+    }
+
+    .container-team p{
+        color: rgb(30, 20, 20);
+        font-size: 40px;
+        font-weight: bold;
+        font-family: Arial, Helvetica, sans-serif;
+        margin: 20px;
+    }
+
+    .box:hover{
+        background-color: lightyellow;
+        box-shadow: 5px 5px 5px black;
+        transition: 1s;
+    }
+    /* IA4 */
+    .container-feature{
+        background-color: yellow;
+        padding: 40px;
+    }
+
+    .container-feature h2{
+        color: grey;
+        font-size: 50px;
+        font-weight: bold;
+        font-family: cursive;
+        margin:20px
+    }
+
+    .search{
+        width: 50%;
+        color: darkgray;
+        font-size: 30px;
+        font-weight: bold;
+        background-color: lightgray;
+        border:3px solid black;
+        margin-bottom: 30px;
+
+        /* move serach bar to center */
+
+        display: block;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    table, th, td{
+        border: 2px solid gray;
+        height: 70px;
+
+    }
+    th{
+        background-color: gray;
+        color: yellow;
+        font-size: 25px;
+        text-align: center;
+    }
+
+    td{
+        color: rgb(77,77,77);
+        font-size:  25px;
+        text-align: center;
+    }
+
+    tr:hover{
+        background-color: rgb(184,184,184);
+        color: yellow;
+        transition: 1s;
+    }
+
+    td:hover{
+        color:yellow;
+    }
+
+    /* IA5 */
+    .slide-pic{
+        width: 100%;
+        height: 400px;
+    }
+
+    .container-smart h2{
+        background-color: gray;
+        color: white;
+        font-size:30px;
+        opacity: 0.8;
+        margin-bottom: 20px;
+    }
+
+    .carousel-control-prev-icon{
+        background-color: gray;
+        width: 50px;
+        height: 50px;
+        color: yellow;
+    }
+
+    .carousel-control-next-icon{
+        background-color: gray;
+        width: 50px;
+        height: 50px;
+        color: yellow;
+    }
+
+    .carousel-indicators [data-bs-target]{
+        background-color: yellow;
+        width: 20px;
+        height: 20px;
+        border-radius: 50%;
+    }
+
+    /* IA6 */
+    .container-customer{
+        background-color: lightyellow;
+        padding: 40px;
+    }
+
+    .customer{
+        width: 300px;
+        height: 300px;
+        border-radius: 50%;
+        border: 10px solid gray;
+    }
+
+    .container-customer h2{
+        font-size: 60px;
+        margin: 30px;
+        color: grey;
+        font-weight: bold;
+        font-family: cursive;
+        font-style: italic;
+    }
+
+    .nav-link{
+        color: lightyellow;
+        font-size: 30px;
+    }
+
+    .nav-tabs .nav-link{
+        background-color: grey;
+
+    }
+
+    .nav-tabs .nav-link:focus{
+        color: grey;
+        background-color: yellow;
+    }
+
+    .container-customer h3{
+        font-size: 40px;
+        margin: 30px;
+        color: grey;
+        font-weight: bold;
+        font-family:'Courier New', Courier, monospace;
+    }
+
+    .container-customer p{
+        font-size: 30px;
+        margin: 30px;
+        color: grey;
+        font-weight: lighter;
+        font-family:'Courier New', Courier, monospace;
+    }
+
+    /* IA7 */
+    .order{
+        width: 300px;
+        height: 300px;
+        border-radius: 50%;
+        border: 8px solid gray;
+    }
+
+    .container-order{
+        padding: 40px;
+        background-color: lightgray;
+    }
+
+    .container-order h2{
+        font-size: 40px;
+        color: gray;
+        font-weight: bold;
+        font-family: fantasy;
+    }
+
+    .container-order p{
+        font-size: 30px;
+        color: rgb(142, 5, 14);
+        font-weight: bold;
+        font-family: fantasy;
+    }
+
+    .container-order button{
+        font-size: 30px;
+        color: white;
+        background-color: rgb(64, 64, 64);
+        width: 60%;
+    }
+
+    .container-order button:hover{
+        font-size: 30px;
+        color: rgb(179, 132, 52);
+        background-color: rgb(64, 64, 64);
+        width: 60%;
+    }
+
+    .modal-content{
+        background-color: lightyellow;
+        font-size: 25px;
+        color: black;
+    }
+
+    .modal-dialog{
+        width: 600px
+    }
+
+    .modal-footer button{
+        width: 100%;
+        color: yellow;
+        background-color: black;
+        font-size: 30px;
+    }
+
+    .modal-header h3{
+        color: rgb(11, 0, 0);
+        font-size: 30px;
+        font-family: cursive;
+    }
+
+    /* IA8 */
+    .container-contact{
+        background-color: gray;
+        padding: 40px;
+    }
+    .container-contact h2{
+        font-size: 40px;
+        color: yellow;
+        font-family: cursive;
+        font-weight: bold;
+        margin-bottom: 30px;
+    }
+    .container-contact p{
+        font-size: 30px;
+        color: white;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+    .container-contact input{
+        margin-bottom: 20px;
+        font-size: 30px;
+        color: gray;
+        background-color: yellow;
+    }
+    .container-contact textarea{
+        margin-bottom: 20px;
+        font-size: 30px;
+        color: gray;
+        background-color: yellow;
+    }
+    .container-contact label{
+        margin-bottom: 20px;
+        font-size: 30px;
+        color: rgb(250, 235, 70);
+    }
+    .container-contact input[type="checkbox"]{
+        transform: scale(2);
+        margin: 10px; 
+    }
+    .container-contact input[type="radio"]{
+        transform: scale(2);
+        margin: 10px; 
+    }
+    .container-contact .btn-primary{
+        margin-top: 20px;
+        font-size: 30px;
+    }
+
+    /* IA9 */
+    .navbar{
+        background-color: rgb(33, 33, 33);
+        padding: 10px;
+        position: fixed;
+        width: 100%;
+        opacity: 0.8;
+        z-index: 10;
+    }
+    .navbar li a{
+        color: white;
+        font-size: 25px;
+        padding: 10px;
+        text-decoration: none;
+    }
+    .navbar li a:hover{
+        color: lightgreen;
+        background-color: black;
+        transition: 1s;
+        padding: 15px;
+    }
+    .navbar-brand{
+        color: lightgreen;
+        font-size: 25px;
+        font-family: cursive;
+        font-weight: bold;
+    }
+    .navbar-toggler{
+        color: lightgreen;
+        background-color: lightgrey;
+    }
+     footer{
+        background-color: lightyellow;
+        padding: 50px;
+    }
+    footer p{
+        font-size: 25px;
+        color: gray;
+        padding: 20px;
+        font-family: cursive;
+        font-weight: bold;
+    }
+
+  </style>
+
+<!-- JavaScript -->
+ <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js" integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+  <script>
+    //IA1
+    function WelcomeMsg(){
+            alert("Welcome to JHTech Innovators website");
+    }
+    
+    //IA2
+    function showInfo(){
+
+        var x=document.getElementById("productInfo")
+
+        if(x.style.display=="none"){
+            // Condition 1 where display is one
+            x.style.display="block";
+        }else{
+            // Condition 2 where display is block
+            x.style.display="none";
+        }
+    }
+    
+    //IA3
+    //image1
+        function hoverImage1(){
+            document.getElementById("image1").src="images/image11.jpg"
+        }
+        function unhoverImage1(){
+            document.getElementById("image1").src="images/image1.jpg"
+        }
+        //image2
+        function hoverImage2(){
+            document.getElementById("image2").src="images/image22.jpg"
+        }
+        function unhoverImage2(){
+            document.getElementById("image2").src="images/image2.jpg"
+        }
+        //image3
+        function hoverImage3(){
+            document.getElementById("image3").src="images/image33.jpg"
+        }
+        function unhoverImage3(){
+            document.getElementById("image3").src="images/image3.jpg"
+        } 
+
+    //IA4
+        $(document).ready(function(){
+        $("#mySearch").on("keyup", function(){
+            var value=$(this).val().toLowerCase();
+            $("#myTable tr").filter(function(){
+                $(this).toggle($(this).text().toLocaleLowerCase().indexOf(value)>-1)
+            });
+        });
+
+    });
+
+    //IA5
+
+
+    //IA6
+    //IA7
+    //IA8
+    function validateForm()
+        {
+            var name=document.getElementById("name").value;
+            var email=document.getElementById("email").value;
+            if (name=="" || email==""){
+                alert("Name or/and Emailis missing!")
+                return false;
+            }
+        }
+
+    //IA9
+
+  </script>
+
+</head>
+<body>
+    <!-- HTML Content Here -->
+
+    <!-- IA91 -->
+     <nav class="navbar navbar-expand-lg navbar-light">
+        <a class="navbar-brand" href="#">
+            CoolCore Technologies
+        </a>
+        <!-- Small Screen -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#button">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <!-- Large screen -->
+         <div class="collapse navbar-collapse" id="button">
+            <ul class="nav navbar-nav">
+                <li><a href="#about">About</a></li>
+                <li><a href="#product">Product</a></li>
+                <li><a href="#team">Team</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#smart">Smart</a></li>
+                <li><a href="#costumer">Testimonial</a></li>
+                <li><a href="#order">Order</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+         </div>
+    </nav>
+
+    <!-- IA1 -->
+     <div class="container-company text-center" id="about">
+            <h2>    CoolCore Technologies   </h2>
+            <p>      CoolSmart    </p>
+            <button onclick="WelcomeMsg()">    Welcome!    </button>
+        </div>
+
+    <!-- IA2 -->
+     <div class="container-product text-center" id="product">
+        <div class="row">
+            <!-- Left Column -->
+            <div class="col-sm-8">
+                <h2>CoolCore Technologies</h2>
+                <p id="productInfo" style="display: none;">
+                    The CoolCore Smart Fridge is a cutting edge, 
+                    Wi-Fi-enabled refrigerator that improves kitchen productivity and food storage. 
+                    It has an inside camera, a smart cooling system that modifies temperatures according to contents and usage patterns, 
+                    and an innovative touchscreen control panel. 
+                    Users can remotely monitor inventory, receive expiration notifications, 
+                    and modify settings from any location by using a mobile app. Its elegant design blends practicality and style, 
+                    making it ideal for modern smart homes.
+                </p>
+                <button onclick="showInfo()">Product Information</button> 
+            </div>
+            <!-- Right Column -->
+            <div class="col-sm-4">
+                <img class="Product" src="images/Product2.jpg">
+
+            </div>
+        </div>
+    </div>
+
+    <!-- IA3 -->
+     <div class="container-team text-center" id="team">
+        <div class="row">
+                
+                <h2>CoolCore Technologies</h2>
+            
+                
+                <!-- column1 -->
+                <div class="col-sm-4">
+                    <div class="box">
+                        <h3> CEO</h3>
+                        <img class="member" id="image1" src="images/image1.jpg" onmouseover="hoverImage1()" onmouseout="unhoverImage1()">
+                        <p> Johnny Hernandez</p>
+                    </div>
+                </div>
+
+                <!-- column 2 -->
+                <div class="col-sm-4">
+                    <div class="box">
+                        <h3> CTO</h3>
+                        <img class="member" id="image2" src="images/image2.jpg" onmouseover="hoverImage2()" onmouseout="unhoverImage2()">
+                        <p> DoomSlayer</p>
+                    </div>
+                </div>
+
+                <!-- column 3 -->
+                <div class="col-sm-4">
+                    <div class="box">
+                        <h3> CMO</h3>
+                        <img class="member" id="image3" src="images/image3.jpg" onmouseover="hoverImage3()" onmouseout="unhoverImage3()">
+                        <p> Kiryu</p>
+                    </div>
+                </div>
+        </div>
+
+
+    </div>
+
+    <!-- IA4 -->
+     <div class="container-feature text-center" id="features">
+        <div class="row">
+            <h2>CoolCore Technologies Features</h2>
+            <!-- Search Bar -->
+            <input id="mySearch" type="text" class="search" placeholder="search...">
+
+            <!-- Table to present features -->
+            <table>
+                <!-- Table Head -->
+                <thread>
+                    <tr>
+                        <th>
+                            Items
+                        </th>
+                        <th>
+                            Features
+                        </th>
+                        <th>
+                            Descriptions
+                        </th>
+                    </tr>
+                </thread>
+                <!-- Table Body -->
+                <tbody id="myTable">
+                    <tr>
+                        <td>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-wifi" viewBox="0 0 16 16">
+  <path d="M15.384 6.115a.485.485 0 0 0-.047-.736A12.44 12.44 0 0 0 8 3C5.259 3 2.723 3.882.663 5.379a.485.485 0 0 0-.048.736.52.52 0 0 0 .668.05A11.45 11.45 0 0 1 8 4c2.507 0 4.827.802 6.716 2.164.205.148.49.13.668-.049"/>
+  <path d="M13.229 8.271a.482.482 0 0 0-.063-.745A9.46 9.46 0 0 0 8 6c-1.905 0-3.68.56-5.166 1.526a.48.48 0 0 0-.063.745.525.525 0 0 0 .652.065A8.46 8.46 0 0 1 8 7a8.46 8.46 0 0 1 4.576 1.336c.206.132.48.108.653-.065m-2.183 2.183c.226-.226.185-.605-.1-.75A6.5 6.5 0 0 0 8 9c-1.06 0-2.062.254-2.946.704-.285.145-.326.524-.1.75l.015.015c.16.16.407.19.611.09A5.5 5.5 0 0 1 8 10c.868 0 1.69.201 2.42.56.203.1.45.07.61-.091zM9.06 12.44c.196-.196.198-.52-.04-.66A2 2 0 0 0 8 11.5a2 2 0 0 0-1.02.28c-.238.14-.236.464-.04.66l.706.706a.5.5 0 0 0 .707 0l.707-.707z"/>
+</svg>
+                        </td>
+                        <td>Wi-Fi Connectivity</td>
+                        <td>Enables remote control, real-time status updates, firmware updates, and integration with smart home systems.</td>
+                    </tr>
+
+                    <tr>
+                        <td>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-bluetooth" viewBox="0 0 16 16">
+  <path fill-rule="evenodd" d="m8.543 3.948 1.316 1.316L8.543 6.58zm0 8.104 1.316-1.316L8.543 9.42zm-1.41-4.043L4.275 5.133l.827-.827L7.377 6.58V1.128l4.137 4.136L8.787 8.01l2.745 2.745-4.136 4.137V9.42l-2.294 2.274-.827-.827zM7.903 16c3.498 0 5.904-1.655 5.904-8.01 0-6.335-2.406-7.99-5.903-7.99S2 1.655 2 8.01C2 14.344 4.407 16 7.904 16Z"/>
+</svg>
+                        </td>
+                        <td>Bluetooth</td>
+                        <td>Used for close-range pairing with smartphones and syncing data like shopping lists, user preferences, or recipes.</td>
+                    </tr>
+
+                    <tr>
+                        <td>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-person-badge-fill" viewBox="0 0 16 16">
+  <path d="M2 2a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2zm4.5 0a.5.5 0 0 0 0 1h3a.5.5 0 0 0 0-1zM8 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6m5 2.755C12.146 12.825 10.623 12 8 12s-4.146.826-5 1.755V14a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1z"/>
+</svg>
+                        </td>
+                        <td>NFC (Near Field Communication)</td>
+                        <td>Allows tap-based interactions like quick user profile switching, grocery tracking, or meal planning with a tap of your phone.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <!-- IA5 -->
+     <div class="container-smart text-center" id="smart">
+        <div class="row">
+
+            <div class="carousel slide" id="slideshow" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                    <!--part 1 smart feature images -->
+                        <!-- feature 1 -->
+                        <div class="carousel-item active">
+                            <img class="slide-pic" src="images/smart1.jpg">
+                            <div class="carousel-caption">
+                                <h2>Wi-Fi Connectivity for apps</h2>
+                            </div>
+                        </div>
+
+                        <!-- feature 2 -->
+                        <div class="carousel-item active">
+                            <img class="slide-pic" src="images/smart2.jpg">
+                            <div class="carousel-caption">
+                                <h2>Built-in Camera</h2>
+                            </div>
+                        </div>
+
+
+                        <!-- feature 3 -->
+                         <div class="carousel-item active">
+                            <img class="slide-pic" src="images/smart3.jpg">
+                            <div class="carousel-caption">
+                                <h2>NFC for fast profile switching and grocery tracking</h2>
+                            </div>
+                        </div>
+
+                    <!-- part 2 button -->
+                        <button class="carousel-control-prev" type="button" data-bs-slide="prev" data-bs-target="#slideshow">
+                            <span class="carousel-control-prev-icon">
+
+                            </span>
+                        </button>
+
+                        <button class="carousel-control-next" type="button" data-bs-slide="next" data-bs-target="#slideshow">
+                            <span class="carousel-control-next-icon">
+                                
+                            </span>
+                        </button>
+                    <!-- part 3 indicators -->
+                    <div class="carousel-indicators">
+                        <!-- indicator 1 -->
+                        <button type="button" data-bs-target="#slideshow" data-bs-slide-to="0" class="active">
+                        </button>
+
+                        <!-- indicator 2 -->
+                        <button type="button" data-bs-target="#slideshow" data-bs-slide-to="1">
+                        </button>
+
+                        <!-- indicator 3 -->
+                        <button type="button" data-bs-target="#slideshow" data-bs-slide-to="2">
+                        </button>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- IA6 -->
+     <div class="container-customer text-center" id="costumer">
+        <div class="row">
+            <h2> Customer Testimonials</h2>
+            <!-- NavBar for buttons -->
+            <nav>
+                <div class="nav nav-tabs nav-justified">
+                    <!-- Button 1 -->
+                    <button class="nav-link active" data-bs-toggle="tab" data-bs-target="#menu1">
+                        Luigi
+                    </button>
+                    <!-- Button 2 -->
+                    <button class="nav-link" data-bs-toggle="tab" data-bs-target="#menu2">
+                        Max Payne
+                    </button>
+                    <!-- Button 3 -->
+                     <button class="nav-link" data-bs-toggle="tab" data-bs-target="#menu3">
+                        Cortana
+                    </button>
+                </div>
+            </nav>
+            <!-- Content -->
+            <div class="tab-content">
+                <!-- Customer 1 -->
+                <div class="tab-pane fade show active" id="menu1">
+                    <h3> Luigi</h3>
+                    <img class="customer" src="images/customer1.jpg">
+                    <p>Great product, I love it so much</p>
+                </div>
+                <!-- Customer 2 -->
+                <div class="tab-pane fade show" id="menu2">
+                    <h3> Max Payne</h3>
+                    <img class="customer" src="images/customer2 (1).jpg">
+                    <p>Life changing!</p>
+                </div>
+                <!-- Customer 3 -->
+                 <div class="tab-pane fade show" id="menu3">
+                    <h3> Cortana</h3>
+                    <img class="customer" src="images/customer2 (3).jpg">
+                    <p>Amazing product!</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- IA7 -->
+     <div class="container-order text-center" id="order">
+        <div class="row">
+            <div class="col-sm-12">
+                <img class="order" src="images/order.jpg">
+                <h2> CoolCore SmartFridge</h2>
+                <p> Do you want to pre-order it? Order Now!</p>
+                <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#link">
+                    Pre-Oder Now!
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Part -->
+     <div class="modal fade" id="link">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <!-- Header -->
+                <div class="modal-header">
+                    <h3>Pre-Order Form</h3>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal">
+
+                    </button>
+                </div>
+                <!-- Body -->
+                <div class="modal-body">
+                    <div class="form-group">
+                        <label>SmartFridge $1999.99</label>
+                        <input  type="number" class="form-control" placeholder="How many do you want?">
+
+                        <label>Email</label>
+                        <input  type="text" class="form-control" placeholder="Your Email">
+                        
+                    </div>
+                </div>
+                <!-- Footer -->
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-primary">Pay</button>
+                </div>
+
+            </div>
+        </div>
+     </div>
+
+    <!-- IA8 -->
+     <div class="container-contact text-center" id="contact">
+        <div class="row">
+
+            <h2>Contact Us</h2>
+
+            <!-- left column - contact inform-->
+            <div class="col-sm-4">
+                <p>Email: Jhernandez@csudh.edu</p>
+                <p>Phone Number: 555-555-5555</p>
+                <p>Address: 1100 E Victoria Carson, CA</p>
+
+            </div>
+            <!-- right column - form -->
+             <div class="col-sm-8">
+                <form>
+                    <!-- Row 1 -->
+                    <div class="row">
+                        <div class="col-sm-6">
+                            <input class="for-control" placeholder="Name" id="name">
+
+                        </div>
+                        <div class="col-sm-6">
+                            <input class="form-conrol" placeholder="Email" id="email">
+                        </div>
+                    </div>
+                    <!-- Row 2 -->
+                    <div class="row">
+                        <div class="col-sm-12">
+                            <textarea class="form-control" placeholder="Comment" row="5">
+
+                            </textarea>
+                        </div>
+                    </div>
+                    <!-- Row 3 -->
+                    <div class="row">
+                        <div class="col-sm-6">
+                            <label><input type="checkbox" name="gender" value="male">Male</label>
+                            <label><input type="checkbox" name="gender" value="female">Female</label>
+                        </div>
+                        <div class="col-sm-6">
+                            <label><input type="radio" name="membership" value="member">Member</label>
+                            <label><input type="radio" name="membership" value="non-member">Non-member</label>
+
+                        </div>
+                    </div>
+                    <!-- Row 4 -->
+                    <div class="row">
+                        <label>
+                            Income Level
+                        </label>
+                        <select class="form-control" id="income-level">
+                            <option value="low">Low</option>
+                            <option value="middle">Middle</option>
+                            <option value="high">High</option>
+                        </select>
+                    </div>
+                    <!-- Row 5 - submit button-->
+                    <div class="row">
+                        <button class="btn btn-primary" onclick="validateForm()">Submit</button>
+                    </div>
+                </form>
+             </div>
+        </div>
+    </div>
+
+    <!-- IA92 -->
+    <footer class="container-footer text-center">
+        <a href="#about">
+            <svg xmlns="http://www.w3.org/2000/svg" stroke="grey" stroke-width="2" width="30" height="30" fill="gray" class="bi bi-chevron-up" viewBox="0 0 16 16">
+                <path fill-rule="evenodd" d="M7.646 4.646a.5.5 0 0 1 .708 0l6 6a.5.5 0 0 1-.708.708L8 5.707l-5.646 5.647a.5.5 0 0 1-.708-.708z"/>
+            </svg>
+        </a>
+        <br>
+        <br>
+        <br>
+        <p>Copyright &copy; CoolCore Technologies, All Right Reserved</p>
+    </footer>
+
+</body>
+</html>
